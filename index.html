@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Impacto de las páginas web en la publicidad</title>
+  <meta name="description" content="Como han impactado las paginas web en la publicidad actual." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#c084fc;       
+      --muted:#6b7280;
+      --bg:#ffccff;           
+      --card:#f7ffe6;         
+      margin:0; 
+      color:#0f172a; 
+      background:var(--bg);
+      line-height:1.6;
+    }
+
+    body {
+      text-align: justify;  /* Texto justificado */
+    }
+
+    header{
+      background:linear-gradient(90deg,#ffe6ff, #ffddff);
+      padding:2rem 1rem;
+      border-bottom:1px solid #e6eef0;
+    }
+
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      padding:1rem;
+    }
+
+    h1{
+      font-size:clamp(1.4rem,2.5vw,2.25rem);
+      margin:0 0 .25rem;
+    }
+
+    p.lead{
+      margin:0;
+      color:var(--muted);
+    }
+
+    nav.breadcrumb{
+      margin-top:.75rem;
+      font-size:.9rem;
+      color:var(--muted);
+    }
+
+    main{
+      padding:2rem 1rem;
+    }
+
+    section.card, aside.card{
+      background:var(--card);              
+      padding:1.25rem;
+      margin:1rem 0;
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(2,6,23,0.04);
+      border:3px solid var(--accent);      
+      text-align: justify;                
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:1rem;
+    }
+
+    @media(min-width:900px){
+      .grid{grid-template-columns:2fr 1fr}
+    }
+
+    h2{
+      margin:0 0 .5rem;
+    }
+
+    ul{
+      margin:0 0 1rem 1.25rem;
+    }
+
+    .stat{
+      display:flex;
+      gap:.75rem;
+      align-items:center;
+    }
+
+    .stat .num{
+      font-weight:700;
+      font-size:1.35rem;
+      color:var(--accent);
+    }
+
+    footer{
+      padding:1.25rem;
+      border-top:1px solid #ecf2f2;
+      background:#ffe6ff;
+    }
+
+    .cta{
+      display:inline-block;
+      background:var(--accent);
+      color:#fff;
+      padding:.5rem .9rem;
+      border-radius:10px;
+      text-decoration:none;
+    }
+
+    .small{
+      font-size:.9rem;
+      color:var(--muted);
+    }
+
+    .code{
+      background:#e6eef0;
+      padding:.5rem;
+      border-radius:6px;
+      font-family:monospace;
+      font-size:.95rem;
+    }
+
+    .references li{
+      margin-bottom:.5rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>Impacto de las páginas web en la publicidad</h1>
+      <p class="lead">Hoy en dia las paginas web son una herramienta fundamental para los emprendedores.</p>
+          </div>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>¿Que son las paginas web?</h2>
+      <p>Las páginas web ya no son solo vitrinas estáticas: son plataformas dinámicas que permiten publicidad dirigida, experiencias personalizadas y medición en tiempo real. Este documento explora los cambios clave, las ventajas competitivas y las mejores prácticas para aprovechar los sitios web en estrategias publicitarias.</p>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Evolución histórica (breve)</h2>
+        <p>Desde los banner ads de los años 90 hasta las landing pages y los ecosistemas de datos actuales, la web ha permitido que la publicidad pase de masiva y cuantitativa a personalizada y medible.</p>
+        <ul>
+          <li><strong>Años 90:</strong> banners y directorios.</li>
+          <li><strong>2000s:</strong> publicidad contextual y primeros modelos de pago por clic.</li>
+          <li><strong>2010s:</strong> analítica, retargeting y social ads.</li>
+          <li><strong>2020s:</strong> experiencias web personalizadas, comercio conversacional e integración omnicanal.</li>
+        </ul>
+
+        <h3>Ventajas principales</h3>
+        <ul>
+          <li>Segmentación y personalización en tiempo real.</li>
+          <li>Medición precisa (conversiones, CTR, tiempo en página).</li>
+          <li>Control creativo y flexibilidad (A/B testing).</li>
+          <li>Costos relativamente bajos comparados con medios tradicionales.</li>
+        </ul>
+
+        <h3>Métricas clave</h3>
+        <ul>
+          <li>Tasa de conversión (CR)</li>
+          <li>CTR (Click Through Rate)</li>
+          <li>Costo por adquisición (CPA)</li>
+          <li>Tiempo en página y tasa de rebote</li>
+          <li>Ingresos por visitante</li>
+        </ul>
+      </section>
+
+      <aside class="card">
+        <h2>Resumen rápido</h2>
+        <p class="small">Esta área contiene ideas rápidas y recomendaciones para equipos de marketing.</p>
+        <div class="stat">
+          <div class="num">1</div>
+          <div>
+            <div class="small">Prioridad:</div>
+            <div>Optimizar la UX de la landing page para reducir CPA.</div>
+          </div>
+        </div>
+        <hr />
+        <p class="small">Checklist:</p>
+        <ul>
+          <li>Velocidad de carga &lt; 3s</li>
+          <li>Formulario simple (max 4 campos)</li>
+          <li>Integración con analítica y píxeles</li>
+        </ul>
+        <a class="cta" href="#recomendaciones">Ver recomendaciones</a>
+      </aside>
+    </div>
+
+    <section class="card" id="recomendaciones">
+      <h2>Recomendaciones prácticas</h2>
+      <ol>
+        <li>Optimiza la velocidad (imágenes responsive, lazy loading, CDN).</li>
+        <li>Implementa tracking fiable (Google Analytics/GA4, píxeles de redes sociales).</li>
+        <li>Construye landing pages específicas para cada campaña.</li>
+        <li>Prueba variantes y decide con datos (A/B testing).</li>
+        <li>Cuida la coherencia entre anuncio y página destino.</li>
+      </ol>
+
+      <h3>Herramientas útiles</h3>
+      <ul>
+        <li>Plataformas de analítica y tag managers.</li>
+        <li>Constructores de landing pages y CMSs modernos.</li>
+        <li>Plataformas de automatización y CRM para seguimiento post-conversión.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Estudios de caso (ejemplos)</h2>
+      <p class="small">Ejemplos ilustrativos — sustituye con casos reales cuando dispongas de datos.</p>
+      <h3>Campaña de e-commerce</h3>
+      <p>Una marca diseñó landing pages por producto y redujo CPA al 40% usando pruebas A/B y optimización de velocidad.</p>
+      <h3>Lanzamiento local</h3>
+      <p>Un comercio local integró formularios simplificados y calendario de citas en la web, aumentando reservas vía web un 60%.</p>
+    </section>
+
+    <section class="card">
+      <h2>Consideraciones éticas y legales</h2>
+      <p>Recopilar y usar datos de usuarios exige cumplimiento con leyes de privacidad (por ejemplo, GDPR, leyes locales) y buenas prácticas: transparencia, consentimiento y seguridad de datos.</p>
+    </section>
+
+    <section class="card">
+      <h2>Conclusión</h2>
+      <p>Las páginas web son el centro de muchas estrategias publicitarias modernas: permiten personalización, medición y optimización continua. Invertir en experiencia web y analítica suele ofrecer un retorno claro en la mayoría de industrias.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="small">Creado por Atziri.</p>
+    </div>
+  </footer>
+</body>
+</html>
